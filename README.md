@@ -24,7 +24,7 @@ Here are some ideas to get you started:
 
 探索智能体应用，打磨实用工具，在开源协作中持续学习。
 
-[GitHub](https://github.com/haosong384) · [ChatNav](https://github.com/haosong384/ChatNav) · [My Pull Requests](https://github.com/pulls?q=is%3Apr+author%3Ahaosong384)
+[GitHub](https://github.com/haosong384)
 
 </div>
 
